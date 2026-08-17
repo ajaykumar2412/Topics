@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebDev Topics | HTML CSS JavaScript React</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">Web<span>Dev</span> Topics</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav id="nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="html.html">HTML</a>
+      <a href="css.html">CSS</a>
+      <a href="javascript.html">JavaScript</a>
+      <a href="react.html">React</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">FRONTEND LEARNING HUB</p>
+        <h1>Master the important topics of <span>modern web development.</span></h1>
+        <p class="hero-text">A simple, responsive reference website covering the core concepts you should learn in HTML, CSS, JavaScript, and React.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="html.html">Start Learning →</a>
+          <a class="btn secondary" href="#topics">Explore Topics</a>
+        </div>
+      </div>
+      <div class="code-card">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <pre><code>&lt;website&gt;
+  &lt;html /&gt;
+  &lt;css /&gt;
+  &lt;javascript /&gt;
+  &lt;react /&gt;
+&lt;/website&gt;</code></pre>
+      </div>
+    </section>
+
+    <section class="section" id="topics">
+      <div class="section-heading">
+        <p class="eyebrow">ROADMAP</p>
+        <h2>Choose a topic</h2>
+        <p>Learn in this order: structure → styling → programming → components.</p>
+      </div>
+      <div class="topic-grid">
+        <a class="topic-card html-card" href="html.html">
+          <span class="topic-icon">H</span><h3>HTML</h3>
+          <p>Build the structure and meaning of web pages.</p><span class="learn">Important topics →</span>
+        </a>
+        <a class="topic-card css-card" href="css.html">
+          <span class="topic-icon">C</span><h3>CSS</h3>
+          <p>Style, position, animate, and make pages responsive.</p><span class="learn">Important topics →</span>
+        </a>
+        <a class="topic-card js-card" href="javascript.html">
+          <span class="topic-icon">JS</span><h3>JavaScript</h3>
+          <p>Add logic, interaction, APIs, and dynamic behavior.</p><span class="learn">Important topics →</span>
+        </a>
+        <a class="topic-card react-card" href="react.html">
+          <span class="topic-icon">⚛</span><h3>React</h3>
+          <p>Build reusable component-based user interfaces.</p><span class="learn">Important topics →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section learning-path">
+      <div class="section-heading"><p class="eyebrow">BEST ORDER</p><h2>Your learning path</h2></div>
+      <div class="steps">
+        <div><b>01</b><h3>HTML</h3><p>Learn semantic structure, forms, tables, links and accessibility.</p></div>
+        <div><b>02</b><h3>CSS</h3><p>Learn selectors, box model, Flexbox, Grid, responsive design and animations.</p></div>
+        <div><b>03</b><h3>JavaScript</h3><p>Learn variables, functions, arrays, objects, DOM, events, async and modules.</p></div>
+        <div><b>04</b><h3>React</h3><p>Learn components, JSX, props, state, hooks, routing and API integration.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© 2026 WebDev Topics · Built for learning</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>React Topics | WebDev Topics</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="header"><a class="logo" href="index.html">Web<span>Dev</span> Topics</a><button class="menu-btn" id="menuBtn">☰</button><nav id="nav"><a href="index.html">Home</a><a href="html.html">HTML</a><a href="css.html">CSS</a><a href="javascript.html">JavaScript</a><a class="active" href="react.html">React</a></nav></header>
+<main class="topic-page">
+<section class="page-hero react-theme"><p class="eyebrow">04 · UI LIBRARY</p><h1>React Important Topics</h1><p>React is a JavaScript library for building user interfaces from reusable components.</p></section>
+<section class="content-grid">
+<article class="content-card"><h2>Must Learn</h2><ul class="topic-list"><li>Components and component composition</li><li>JSX syntax and rendering</li><li>Props and one-way data flow</li><li>State with <code>useState</code></li><li>Side effects with <code>useEffect</code></li><li>Refs with <code>useRef</code></li><li>Conditional rendering and lists</li><li>Forms and controlled inputs</li><li>Context and custom hooks</li><li>Routing, API calls and loading/error states</li><li>Performance basics and production builds</li></ul></article>
+<article class="content-card"><h2>Example</h2><pre class="example"><code>function Welcome({ name }) {
+  const [count, setCount] = useState(0);
+
+  return (
+    &lt;button onClick={() =&gt; setCount(count + 1)}&gt;
+      Hello {name}: {count}
+    &lt;/button&gt;
+  );
+}</code></pre><h3>Remember</h3><p>React becomes much easier after you are comfortable with <strong>modern JavaScript, especially functions, arrays, objects and async code</strong>.</p></article>
+</section></main><footer><p>Build components, combine them, and create real projects.</p></footer><script src="script.js"></script></body></html>

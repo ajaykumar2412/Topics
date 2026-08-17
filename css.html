@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>CSS Topics | WebDev Topics</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="header"><a class="logo" href="index.html">Web<span>Dev</span> Topics</a><button class="menu-btn" id="menuBtn">☰</button><nav id="nav"><a href="index.html">Home</a><a href="html.html">HTML</a><a class="active" href="css.html">CSS</a><a href="javascript.html">JavaScript</a><a href="react.html">React</a></nav></header>
+<main class="topic-page">
+<section class="page-hero css-theme"><p class="eyebrow">02 · STYLING</p><h1>CSS Important Topics</h1><p>CSS (Cascading Style Sheets) controls the look, layout, responsiveness, and visual effects of web pages.</p></section>
+<section class="content-grid">
+<article class="content-card"><h2>Must Learn</h2><ul class="topic-list"><li>Selectors, specificity and inheritance</li><li>Colors, fonts, backgrounds and borders</li><li>Box model: margin, border, padding, content</li><li>Display, position, z-index and overflow</li><li>Flexbox for one-dimensional layouts</li><li>CSS Grid for two-dimensional layouts</li><li>Responsive design and media queries</li><li>Pseudo-classes and pseudo-elements</li><li>Transitions, transforms and animations</li><li>CSS variables and reusable styles</li></ul></article>
+<article class="content-card"><h2>Example</h2><pre class="example"><code>.card {
+  display: flex;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-radius: 16px;
+}
+
+@media (max-width: 700px) {
+  .card {
+    flex-direction: column;
+  }
+}</code></pre><h3>Remember</h3><p>Practice <strong>Flexbox + Grid + responsive design</strong> heavily. They are essential for modern frontend layouts.</p></article>
+</section></main><footer><p>Responsive layouts are built, not memorized.</p></footer><script src="script.js"></script></body></html>
